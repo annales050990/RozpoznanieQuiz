@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Rozpoznania Pojazdów</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Quiz Rozpoznania Pojazdów</h1>
+
+        <div id="progress"></div>
+
+        <div id="score">
+            Wynik: 0
+        </div>
+
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+
+        <div class="image-box">
+            <img id="vehicleImage" src="" alt="Pojazd">
+        </div>
+
+        <h2>Do jakiej kategorii należy ten pojazd?</h2>
+
+        <div class="answers">
+
+            <button class="answer">MBT</button>
+
+            <button class="answer">IFV</button>
+
+            <button class="answer">APC</button>
+
+            <button class="answer">ADA / AAA</button>
+
+            <button class="answer">SPG</button>
+
+            <button class="answer">MLRS</button>
+
+            <button class="answer">C2</button>
+
+            <button class="answer">Others</button>
+
+        </div>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="data/questions.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>

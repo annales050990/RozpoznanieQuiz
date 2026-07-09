@@ -1,0 +1,177 @@
+body {
+    margin: 0;
+    background: #1b1b1b;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+
+.container {
+    width: 700px;
+    max-width: 95%;
+    margin: auto;
+    text-align: center;
+    padding-top: 10px;
+}
+
+
+h1 {
+    color: #70ff70;
+    font-size: 28px;
+    margin: 10px;
+}
+
+
+#progress {
+    margin: 5px;
+    font-size: 16px;
+}
+
+
+.image-box {
+
+    width: 600px;
+    height: 280px;
+
+    max-width: 90%;
+
+    margin: 15px auto;
+
+    background: #303030;
+
+    border: 2px solid #555;
+
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+
+.image-box img {
+
+    max-width: 90%;
+    max-height: 90%;
+
+    object-fit: contain;
+}
+
+h2 {
+    font-size: 18px;
+    margin: 5px;
+}
+
+
+.answers {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 8px;
+
+    margin-top: 10px;
+
+}
+
+
+.answer {
+
+    font-size: 16px;
+
+    padding: 8px;
+
+    cursor: pointer;
+
+    background: #555;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 6px;
+
+}
+
+
+.answer:hover {
+
+    background: #777;
+
+}
+
+
+#checkButton,
+#nextButton {
+
+    margin-top: 10px;
+
+    padding: 8px 25px;
+
+    font-size: 16px;
+
+    background: #008000;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+}
+
+
+#result {
+
+    margin-top: 8px;
+
+    font-size: 18px;
+
+    min-height: 25px;
+
+}
+
+#score {
+
+    margin:5px;
+
+    font-size:18px;
+
+}
+
+
+.progress-bar {
+
+    width:500px;
+
+    max-width:80%;
+
+    height:15px;
+
+    background:#444;
+
+    margin:10px auto;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+}
+
+
+#progressFill {
+
+    height:100%;
+
+    width:0%;
+
+    background:#70ff70;
+
+    transition:0.3s;
+
+}
